@@ -29,6 +29,26 @@
   .nav a.cta { background: #111; color: #fff; text-decoration: none; font-size: 14px; font-weight: 600; padding: 9px 16px; border-radius: 10px; white-space: nowrap; }
   .nav a:focus-visible { outline: 3px solid #111; outline-offset: 3px; border-radius: 6px; }
   @media (max-width: 520px) { .brand span { display: none; } .nav-in { gap: 14px; padding: 10px 16px; } }
+  .rights { font-size: 12px; line-height: 1.5; color: #8a8a8a; margin-top: 32px; }
+  /* Dark mode: same palette as the extension. Picture boxes stay light (softened) so the pets stay clear. */
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #F2F2F2; --muted: #A3A3A3; --stage: #D6D6D6; --border: #2E2E2E; color-scheme: dark; }
+    body { background: #121212 !important; color: #F2F2F2 !important; }
+    p, li, ul, .lead, .chips li, .feat p { color: #D0D0D0 !important; }
+    h1, h2, h3, .lead strong, a, .brand, footer a, .small a, .meta a { color: #F2F2F2; }
+    .muted, th, .rights, footer, .ask p, .meta, .meta p, .way span { color: #A3A3A3 !important; }
+    th, td { border-bottom-color: #2E2E2E !important; }
+    .nav { background: rgba(18,18,18,.92) !important; border-bottom-color: #2E2E2E !important; }
+    .nav a.link { color: #C8C8C8; } .nav a.link:hover, .nav a.link[aria-current="page"] { color: #F2F2F2; }
+    .nav a.cta, .add, .btn { background: #F2F2F2 !important; color: #111111 !important; }
+    .nav a:focus-visible, .add:focus-visible, .btn:focus-visible, .way:focus-visible { outline-color: #F2F2F2 !important; }
+    .feat, .chips li, .ask, .way { border-color: #2E2E2E !important; }
+    .way { background: #1E1E1E; } .way:hover { border-color: #F2F2F2 !important; }
+    .way svg rect, .way svg path, .way svg circle { stroke: #F2F2F2; }
+    .pets figcaption { color: #555555 !important; }
+    /* light picture boxes keep their dark text */
+    .feat .pic .finding span:last-child { color: #3a3a3a !important; } .feat .pic .finding b { color: #111111; }
+  }
 </style>
 </head>
 <body>
@@ -81,6 +101,7 @@
   <p>If this policy changes, the date above changes with it, and the new version ships with an update to the extension.</p>
   <p>The Desk Crew is made by Vinu Hopman. For questions about this policy, see the <a href="contact.html">contact page</a>.</p>
   <p class="muted" style="margin-top:40px"><a href="./">← Back to The Desk Crew</a></p>
+  <p class="rights">© 2026 Vinu Hopman. The Desk Crew name, Dokie, Cleo and Cola, and all artwork and animations are original work. All rights reserved; please don’t reuse them without permission.</p>
 </main>
 </body>
 </html>
